@@ -1,24 +1,35 @@
-# 组件名称
+## ✨ Features
+- 🚀 **Framework Agnostic** - Core written in pure TS, supports React
+- 📋 **JSON Schema Driven** - Declare UI with JSON, no code needed
+- 🔌 **Plugin Architecture** - Extend via hooks & middleware
+- 📦 **Tree-shakable** - Only bundle what you use
+- 🎨 **Themeable** - Built-in design system support
 
-> 这里写你的组件名称
+## 🎯 Why MetaRender?
+（用一句话说清痛点+解决方案）
+> Building admin panels? Stop writing repetitive UI code. 
+> Define your UI as data, and MetaRender brings it to life.
 
-## 概述
+## 📸 Live Demo
+（放一个GIF动图或在线链接，比文字有说服力10倍）
 
-> 这里是组件的相关描述
-> 
-> 这里是组件的相关描述
-> 
-> 这里是组件的相关描述
+## 🚀 Quick Start
+（代码示例要极简，让人30秒内能跑起来）
 
-> 这里是组件的相关描述
+## 📖 Documentation
+[Link to docs site]
 
-## API
+## 🏗️ Architecture
+（放一张架构图，展示分层设计，这是**简历亮点**）
 
-| 参数 | 说明 | 类型 | 默认值 | 是否必传 |
-| --- | --- | --- | --- | --- |
-| type | 这里是参数说明 | string | 无 | 是 |
-| message | 这里是参数说明 | string | 无 | 是 |
-| description | 这里是参数说明 | string / JSX.Element | 无 | 否 |
-| closable | 这里是参数说明 | boolean | false |  否 |
-| onClose | 这里是参数说明 | ()=>{} | 无 |  否 | 
-| extraCls | 这里是参数说明 | string | 无 | 否 |
+## 📦 Packages
+| Package | Version | Description |
+|---------|---------|-------------|
+| @metarender/core | x.x.x | Core engine |
+| @metarender/react | x.x.x | React bindings |
+
+## 🤝 Contributing
+（展示开源协作意识）
+
+## 📄 License
+MIT
